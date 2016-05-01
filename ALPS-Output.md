@@ -1,6 +1,5 @@
-## ALPS GP SAMPLE OUTPUT
-
-***
+### ALPS GP SAMPLE OUTPUT
+____
 
 ALPS GP with 6 Layers using Generational Replacement strategy
 <img src="http://greyintel.org/resources/img/works/gp/generationalPolynomial.png" height="212" width="462" alt="ALPS GP with 6 Layers using Generational Replacement strategy" />
@@ -31,3 +30,5 @@ ALPS  Vector Representation Generational with Polynomical age layer
 <img src="http://greyintel.org/resources/img/works/alps/ga/gagenpolynomial.png" height="212" width="462" alt="ALPS  Vector Representation Generational with Polynomical age layer" />
 
 ================
+
+____
