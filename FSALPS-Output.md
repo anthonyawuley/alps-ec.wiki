@@ -1,4 +1,4 @@
-## FSALPS OUTPUT  - Feature evolution in Layers
+____
 
 <img src="http://greyintel.org/resources/img/works/fsalps/freq/0.png" height="240" width="462" alt="FSALPS Layer 0" />
 Layer 0
@@ -21,5 +21,4 @@ Layer 8
 <img src="http://greyintel.org/resources/img/works/fsalps/freq/9.png" height="240" width="462" alt="FSALPS Layer 9" />
 Layer 9
 
-
-================
+____
