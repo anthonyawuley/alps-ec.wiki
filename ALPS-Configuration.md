@@ -1,5 +1,5 @@
 ### ALPS CONFIGURATION
-
+____
 only alps related changes are discussed. For full descrption of all related parameters, see tutorial4 of the [ECJ system](https://cs.gmu.edu/~eclab/projects/ecj/)
 
 * parent.0                = ../../../../gp/koza/koza.params
