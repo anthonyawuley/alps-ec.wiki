@@ -1,6 +1,6 @@
-### ALPS CONFIGURATION
 ____
-only alps related changes are discussed. For full descrption of all related parameters, see tutorial4 of the [ECJ system](https://cs.gmu.edu/~eclab/projects/ecj/)
+
+Only alps related changes are discussed. For full descrption of all related parameters, see tutorial4 of the [ECJ system](https://cs.gmu.edu/~eclab/projects/ecj/)
 
 * parent.0                = ../../../../gp/koza/koza.params
 * #ALPS configuration 
@@ -57,3 +57,5 @@ layer is always replaced
 * -----
 * pop.subpop.0.species.pipe.source.1               = ec.alps.gp.breed.Mutation
 * pop.subpop.0.species.pipe.source.0.source.0      = ec.select.TournamentSelection
+
+____
