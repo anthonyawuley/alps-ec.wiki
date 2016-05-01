@@ -29,6 +29,4 @@ ALPS  Vector Representation with 6 Steady State Polynomical age layer
 ALPS  Vector Representation Generational with Polynomical age layer
 <img src="http://greyintel.org/resources/img/works/alps/ga/gagenpolynomial.png" height="212" width="462" alt="ALPS  Vector Representation Generational with Polynomical age layer" />
 
-================
-
-____
+__
