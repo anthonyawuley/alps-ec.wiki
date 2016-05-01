@@ -1,4 +1,3 @@
-### FSALPS CONFIGURATION
 ____
 
 **Content of directory              = ../../../../fsalps/fsalps.params**
