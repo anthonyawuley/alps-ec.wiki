@@ -1,4 +1,3 @@
-### ALPS GP SAMPLE OUTPUT
 ____
 
 ALPS GP with 6 Layers using Generational Replacement strategy
