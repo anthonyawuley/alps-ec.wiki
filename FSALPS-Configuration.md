@@ -1,4 +1,5 @@
 ### FSALPS CONFIGURATION
+____
 
 **Content of directory              = ../../../../fsalps/fsalps.params**
 
@@ -29,3 +30,4 @@ used to determine if frequency in last layer is used to generate probality selec
 
 This is to ensure that the modified KozaBuilder and GrowBuilder in alps.gp.koza are used during tree initialization
 * gp.tc.0.init                 = ec.alps.fsalps.gp.koza.HalfBuilder
+____
